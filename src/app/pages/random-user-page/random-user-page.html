@@ -1,0 +1,36 @@
+
+<div class="bg-light full-page d-flex align-items-center justify-content-center">
+
+  <div class="container mt-4 ">
+    <div class="row justify-content-center">
+    <div class="col-md-4">
+
+    <h1 class="text-center text-black bg-info">Random User Details</h1>
+    <p class="text-center text-black">Click to fetch the details of random users!</p>
+
+<div class="container mt-4 margin-left: 400px">
+<div class="row justify-content-center">
+@for (item of randomuser; track $index) {
+    <div class="col">
+        <div class="card" style="width: 18rem;">
+  <img src="{{item.picture.large}}" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-center">{{item.name.first}}</h5>
+    <p class="card-text text-center">{{item.gender}}</p>
+    
+    
+        <a href="#" class="btn btn-dark text-light w-100 justify-content-center">Details</a>
+    
+    
+  </div>
+</div>
+
+</div>
+}
+
+
+</div>
+</div>
+</div>
+</div>
+</div>
