@@ -1,36 +1,29 @@
+<div class="bg-page d-flex align-items-center justify-content-center min-vh-100">
 
-<div class="bg-light full-page d-flex align-items-center justify-content-center">
+  <div class="container">
+    <h1 class="text-center text-white mb-2">Random User Details</h1>
+    <p class="text-center text-light mb-4">
+      Click to fetch the details of random users!
+    </p>
 
-  <div class="container mt-4 ">
-    <div class="row justify-content-center">
-    <div class="col-md-4">
+    <div class="row justify-content-center g-4">
+    @for (item of randomuser; track $index) {
+    <div class="col-md-4 col-sm-6 d-flex justify-content-center">
 
-    <h1 class="text-center text-black bg-info">Random User Details</h1>
-    <p class="text-center text-black">Click to fetch the details of random users!</p>
+    <div class="card user-card text-center p-3">
+    <img src="{{item.picture.large}}" class="user-img mx-auto" alt="user">
 
-<div class="container mt-4 margin-left: 400px">
-<div class="row justify-content-center">
-@for (item of randomuser; track $index) {
-    <div class="col">
-        <div class="card" style="width: 18rem;">
-  <img src="{{item.picture.large}}" class="card-img-top" alt="...">
-  <div class="card-body">
-    <h5 class="card-title text-center">{{item.name.first}}</h5>
-    <p class="card-text text-center">{{item.gender}}</p>
-    
-    
-        <a href="#" class="btn btn-dark text-light w-100 justify-content-center">Details</a>
-    
-    
+    <div class="card-body">
+    <h5 class="card-title">{{item.name.first}}</h5>
+    <p class="card-text text-muted">{{item.gender}}</p>
+
+  <a href="#" (click)="getUser()" class="btn btn-dark w-100">Details</a>
   </div>
-</div>
+  </div>
 
-</div>
-}
+  </div>
+      }
+    </div>
 
-
-</div>
-</div>
-</div>
-</div>
+  </div>
 </div>
